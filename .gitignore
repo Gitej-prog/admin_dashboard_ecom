@@ -1,0 +1,16 @@
+# Node
+node_modules/
+build/
+.env
+
+# Python
+__pycache__/
+venv/
+*.pyc
+
+# Docker
+*.log
+
+# SSL certificates (never push private keys)
+nginx/ssl/privkey.pem
+nginx/ssl/fullchain.pem
